@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Gasalgi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="checkout">
+    <header>
+        <nav>
+            <div class="logo-brand">
+                <span class="logo-icon"></span>
+                <div>
+                    <h2>GASALGI</h2>
+                    <small>Galeri Gerabah Tanah Liat</small>
+                </div>
+            </div>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="katalog.html">Produk</a></li>
+                <li><a href="index.html#tentang">Tentang</a></li>
+                <li><a href="index.html#lokasi">Lokasi</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+            <a href="keranjang.html" class="btn">🛒 Keranjang (<span id="badge">0</span>)</a>
+        </nav>
+    </header>
+    <section class="produk">
+        <div class="judul">
+            <h2>Checkout</h2>
+            <p>Isi data pembeli. Pesanan diambil langsung di toko.</p>
+        </div>
+        <div class="checkout-grid" id="checkout-area">
+            <div class="kotak">
+                <h3>Data Pembeli</h3>
+                <form id="form-checkout">
+                    <div class="field">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama">
+                        <small class="pesan-salah" id="err-nama"></small>
+                    </div>
+                    <div class="field">
+                        <label for="hp">No. WhatsApp</label>
+                        <input type="text" id="hp">
+                        <small class="pesan-salah" id="err-hp"></small>
+                    </div>
+                    <div class="field">
+                        <label for="tanggal">Tanggal Ambil di Toko</label>
+                        <input type="date" id="tanggal">
+                        <small class="pesan-salah" id="err-tanggal"></small>
+                    </div>
+                    <div class="field">
+                        <label for="bayar">Pembayaran</label>
+                        <select id="bayar">
+                            <option value="">--Pilih--</option>
+                            <option value="Bayar di toko">Bayar di toko</option>
+                            <option value="Transfer">Transfer</option>
+                        </select>
+                        <small class="pesan-salah" id="err-bayar"></small>
+                    </div>
+                    <button type="submit">Buat Pesanan</button>
+                </form>
+            </div>
+            <div class="kotak">
+                <h3>Ringkasan Pesanan</h3>
+                <div id="ringkasan"></div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>Galeri Gerabah Tanah Liat Gasalgi</p>
+        <p>Kerajinan Tradisional dengan Sentuhan Alam</p>
+        <p>&copy; 2026 Gasalgi. Semua Hak Dilindungi.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
